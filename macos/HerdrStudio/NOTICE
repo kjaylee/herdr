@@ -1,0 +1,21 @@
+Herdr Studio is an experimental macOS application built on Herdr.
+
+The open-source distribution is licensed under the GNU Affero General Public
+License, version 3 or any later version (AGPL-3.0-or-later). The complete
+license text is included as LICENSE.txt in the application bundle.
+
+The corresponding source code for a distributed build, including the build
+script for that build, must be published by the distributor in the same source
+repository as this NOTICE. The upstream Herdr project is available at:
+
+https://github.com/ogulcancelik/herdr
+
+The upstream Herdr maintainers offer commercial licenses for organizations
+that cannot comply with the AGPL. Contact hey@herdr.dev for details. This
+notice does not grant a commercial license for modifications made downstream.
+
+Herdr Studio includes SwiftTerm 1.13.x, distributed under the MIT License.
+Copyright (c) 2019-2022 Miguel de Icaza, 2017-2019 the xterm.js authors,
+2014-2016 SourceLair Private Company, and 2012-2013 Christopher Jeffrey.
+The complete SwiftTerm license is included as SwiftTerm-LICENSE.txt in the
+application bundle.
